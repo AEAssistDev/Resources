@@ -1,0 +1,133 @@
+{
+  "fullDuration": [
+    514,
+    639,
+    960,
+    1049,
+    1133,
+    1599,
+    3522,
+    5191
+  ],
+  "onExpire": [
+    451,
+    452,
+    {
+      "id": 1072,
+      "holdMovement": true
+    },
+    {
+      "id": 1132,
+      "holdMovement": true
+    },
+    {
+      "id": 1269,
+      "holdMovement": true
+    },
+    {
+      "id": 1270,
+      "holdMovement": true
+    },
+    {
+      "id": 1384,
+      "holdMovement": true
+    },
+    {
+      "id": 2657,
+      "holdMovement": true
+    },
+    2756,
+    2757,
+    2898,
+    3314,
+    3322,
+    {
+      "id": 3326,
+      "hazard": {
+        "kind": "selfCircle",
+        "range": 5
+      }
+    },
+    {
+      "id": 3351,
+      "hazard": {
+        "kind": "facingCone",
+        "range": 25,
+        "halfAngleDegrees": 45
+      }
+    },
+    3387,
+    3400,
+    3452,
+    3453,
+    {
+      "id": 3793,
+      "holdMovement": true
+    },
+    {
+      "id": 3802,
+      "holdMovement": true
+    },
+    {
+      "id": 4130,
+      "holdMovement": true
+    },
+    4140,
+    4141,
+    {
+      "id": 4144,
+      "holdMovement": true
+    },
+    4342,
+    4343,
+    4344,
+    {
+      "id": 4747,
+      "holdMovement": true
+    },
+    {
+      "id": 4748,
+      "holdMovement": true
+    },
+    {
+      "id": 4749,
+      "hazard": {
+        "kind": "selfCircle",
+        "range": 6
+      }
+    },
+    4751,
+    {
+      "id": 4759,
+      "holdMovement": true
+    },
+    {
+      "id": 4760,
+      "holdMovement": true
+    },
+    {
+      "id": 4761,
+      "hazard": {
+        "kind": "selfCircle",
+        "range": 6
+      }
+    },
+    4976,
+    5543,
+    {
+      "id": 5546,
+      "holdMovement": true
+    }
+  ],
+  "holdMovement": [
+    4768,
+    3589,
+    4519,
+    4562,
+    4396,
+    4446,
+    4447,
+    4753,
+    4755
+  ]
+}
